@@ -949,6 +949,11 @@ reports, one adapting the pipeline to their own model. Decided with the user
       Step 5 is `report.py`'s `joint_refit`~~
 - [ ] Map the checks A1–A6 to the article's assumption numbers
 - [ ] Add a `LICENSE` and a `CITATION.cff`
+- [ ] `derivations/` is local only (user, 2026-12-04; untracked in `6af65d4`, still in
+      history). Replace the references to it with references to the article, or drop them:
+      `tools/loglog.py`, `tools/wilson.py`, `tools/README.md`,
+      `models/percolation_susceptibility_hybrid.py`, `CATALOG.md`, `PLAN.md`, the READMEs
+      of experiments 00 and 61
 
 ### P1 — organize for the two readers
 - [ ] Rewrite the top of `README.md` around two entry points, "Reproduce the paper"
