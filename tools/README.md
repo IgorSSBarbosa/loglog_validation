@@ -107,8 +107,8 @@ the first $m_0$ scales). Verified against a noiseless planted power law
 
 The 4th, `gamma_mle`, is a genuinely different estimator (not OLS on
 logs): the MLE under $\overline Y_k \sim \mathcal N(\mu_k, \sigma^2\mu_k^2/n_k)$
-(CLT on the sample mean itself, not its log) — full derivation, including a
-second-order (concavity) analysis, in `derivations/mle_gamma_estimator.tex`.
+(CLT on the sample mean itself, not its log). Its joint likelihood is not
+established to be globally concave.
 Implemented as direct joint optimization over $(\gamma,\log a_0,\log\sigma^2)$
 from the OLS-on-log starting point; **its result dict must be checked for
 `trustworthy` before using `gamma_hat`** — the joint likelihood is not

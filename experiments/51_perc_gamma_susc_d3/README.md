@@ -2,6 +2,8 @@
 
 **Status: done (2026-11-03).**
 
+**In the article:** the $\gamma_{\rm susc}$ row on $\mathbb Z^3$ is the study `gsusc_d3_explore`, not `gsusc_d3_x4_4h` reported below; see `results/README.md`.
+
 ## Question (user, 2026-11-02)
 
 Run the four-step pipeline of the article's Section "Simulations" (pilot, budget

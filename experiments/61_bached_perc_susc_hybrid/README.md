@@ -1,7 +1,7 @@
 # 61 — Batched susceptibility, $d=5$ (hybrid CPU/GPU model)
 
 Model: `models/percolation_susceptibility_hybrid.py` with `batch_factor`, `batch_exponent` (added 2026-11-13).
-Theory: `derivations/batched_observable.tex`.
+Theory: the article's Definition "Batched observable".
 
 ## Why (user, 2026-11-13)
 

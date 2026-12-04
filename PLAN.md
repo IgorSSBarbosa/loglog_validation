@@ -286,9 +286,6 @@ loglog_validation/
                                   a rational target. box_exponent defaults to 1/d_f
                                   rather than 1/dim: the 2-D default's cutoff drift
                                   1 - d_f/dim is 0.052 there and 0.333 at dim = 6
-  derivations/                  <- standalone write-ups too long for a docstring:
-                                  the gamma MLE; the dropped allocation constant
-                                  and the 88%-coverage defect
   experiments/
     00_synthetic/                planted-truth model, cheap -- start here
     01_srw/                      simple random walk: the cost probe, Experiment B

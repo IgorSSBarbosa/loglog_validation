@@ -2,6 +2,8 @@
 
 **Status: A1–A3 pass (2026-10-31). A4–A5 (5D) not run.**
 
+**In the article:** the $d_f$ rows on $\mathbb Z^2$ and $\mathbb Z^3$ are the studies `pilot_c1_d2_n10m` and `pilot_c1_d3_n1m`, which this README does not report; see `results/README.md`.
+
 ## Question
 
 Experiment 43 found the log-log slope fails D3 in $d=5$ on `face_far`: its leading

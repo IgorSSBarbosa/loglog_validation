@@ -18,9 +18,8 @@ in `tests/test_loglog.py`, not asserted at runtime.
 
 `gamma_mle` is a 4th, genuinely different estimator: the maximum-likelihood
 estimate under Y_bar_k ~ N(mu_k, sigma^2 mu_k^2/n_k) (a CLT approximation of
-the per-scale sample mean itself, not of its log). See
-derivations/mle_gamma_estimator.tex for the full derivation, including a
-second-order analysis showing the joint likelihood is not established to be
+the per-scale sample mean itself, not of its log). A second-order analysis
+(not published with this repository) shows the joint likelihood is not established to be
 globally concave -- gamma_mle's result carries diagnostics that should be
 checked, not just trusted.
 """
@@ -171,8 +170,7 @@ def gamma_mle(scales, y_bar, n) -> dict:
     """Method 4: maximum-likelihood estimate of gamma (see module docstring).
 
     Direct joint optimization over (gamma, log a0, log sigma2) from the
-    OLS-on-log estimate as a starting point (derivations/mle_gamma_estimator.tex,
-    Section "Second-order conditions": the joint likelihood is not established
+    OLS-on-log estimate as a starting point (the joint likelihood is not established
     to be globally concave, so this can in principle converge to a spurious
     point -- the returned dict's diagnostics are not decorative:
 
@@ -242,7 +240,7 @@ def compare_methods(scales, y_bar, n, *, true_gamma: float | None = None) -> dic
             },
             "mle": {
                 "description": "Maximum-likelihood estimate under Y_bar_k ~ N(mu_k, "
-                "sigma^2 mu_k^2/n_k); see derivations/mle_gamma_estimator.tex. Check "
+                "sigma^2 mu_k^2/n_k). Check "
                 "'trustworthy' before using -- see gamma_mle's docstring.",
                 **gamma_mle(scales, y_bar, n),
             },

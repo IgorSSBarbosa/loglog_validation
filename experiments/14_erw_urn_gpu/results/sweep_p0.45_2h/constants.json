@@ -1,0 +1,26 @@
+{
+  "a1": {
+    "origin": null,
+    "se": 0.011845000663188457,
+    "source": "pilot, 3 replicates, pooled then refitted once",
+    "value": -0.24875872562844012
+  },
+  "cv": {
+    "origin": null,
+    "se": 0.000159884414346885,
+    "source": "pilot, mean over 11 scales, spread 0.7557-0.9312",
+    "value": 0.7874777235691084
+  },
+  "d": {
+    "origin": null,
+    "se": 0.00035971346232004987,
+    "source": "cost re-fit, 15,673,929 samples on the planned window 32768..1048576",
+    "value": 1.0043565892419697
+  },
+  "omega1": {
+    "origin": null,
+    "se": 0.0578072258639037,
+    "source": "pilot, 3 replicates, pooled then refitted once",
+    "value": 0.8990169165561965
+  }
+}

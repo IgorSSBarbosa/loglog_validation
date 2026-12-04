@@ -1,0 +1,59 @@
+{
+  "artifact": "plan",
+  "bias": 0.015312065291880473,
+  "budget": 36527863069.16573,
+  "constants_at_plan_time": {
+    "a1": {
+      "origin": null,
+      "se": 0.047050606889831766,
+      "source": "pilot, 5 replicates, pooled then refitted once",
+      "value": 0.8683464390976134
+    },
+    "cv": {
+      "origin": null,
+      "se": 0.0004377156085427487,
+      "source": "pilot, mean over 7 scales, spread 0.4338-0.4559",
+      "value": 0.4407183657473585
+    },
+    "d": {
+      "origin": null,
+      "se": null,
+      "source": "user override (--d)",
+      "value": 2.55
+    },
+    "omega1": {
+      "origin": null,
+      "se": 0.07148349920265747,
+      "source": "pilot, 5 replicates, pooled then refitted once",
+      "value": 0.6354320649541579
+    }
+  },
+  "cost": 36192745059.377846,
+  "cost_ratio": 1.0,
+  "created": "2026-11-17T19:46:28",
+  "feasible": true,
+  "m": 6,
+  "m0": 5,
+  "max_scale": null,
+  "n": 108,
+  "produced_by": "src/study/plan.py",
+  "recipe_path": "experiments/53_perc_gamma_susc_d2/recipes/samples_pilot_gsusc_d2_layers_batched_final.json",
+  "replicates": 3,
+  "rho": 2.0,
+  "rmse": 0.021174483372490435,
+  "scales": [
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "sd": 0.01462530008543631,
+  "seconds": 4762.203297286559,
+  "throughput": 7600000.0,
+  "throughput_source": "--throughput",
+  "total_cost": 108578235178.13354,
+  "total_seconds": 14286.609891859676,
+  "work": 36192745059.377846
+}

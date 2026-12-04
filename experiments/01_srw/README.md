@@ -767,7 +767,7 @@ $m_0=2$, 3000 draws):
 
 | quantity | closed form | measured | ratio |
 |---|---|---|---|
-| bias, our $C_b\rho^{-\omega_1m_0}$ (Part I of the derivations note) | $8.091\times10^{-3}$ | $8.069\times10^{-3}$ | 0.997 |
+| bias, our $C_b\rho^{-\omega_1m_0}$ (derived in a note not published with this repository) | $8.091\times10^{-3}$ | $8.069\times10^{-3}$ | 0.997 |
 | sd, eq. (720)'s $\sigma_{\mathrm{se}}$ | $4.313\times10^{-4}$ | $4.267\times10^{-4}$ | 0.989 |
 | eq. (720)'s $\mathcal B_{\mathrm{fs}}$ *bound* | $1.288\times10^{-2}$ | $8.069\times10^{-3}$ | 1.60 — conservative, as a bound must be |
 

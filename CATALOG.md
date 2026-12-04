@@ -9,8 +9,7 @@ Scope: `tools/`, `src/`, `calibration/`, `models/` — 32 modules, 11,143 non-bl
 lines, 189 module-level public functions (§4 indexes the ones worth naming; counts
 re-measured 2026-09-04, and the earlier "23 modules, ~5,900 lines" predated
 `exercise_all.py`, which is 2,596 lines on its own). Not covered: `tools/tests/`
-(gitignored, local-only), `experiments/*/` (recipes + data, no code), `derivations/`
-(LaTeX).
+(gitignored, local-only) and `experiments/*/` (recipes + data, no code).
 
 ---
 

@@ -2,6 +2,8 @@
 
 **Status: torus study done (2026-11-05), interval misses 43/18; exploration study stopped (2026-11-07) to investigate its cost.**
 
+**In the article:** the $\gamma_{\rm susc}$ row on $\mathbb Z^2$ is the study `pilot_gsusc_d2_layers_batched`, which this README does not report; see `results/README.md`.
+
 ## Question (user, 2026-11-05)
 
 Fill the $d=2$ cell of the article's percolation table: experiment 51's pipeline

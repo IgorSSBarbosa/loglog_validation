@@ -917,40 +917,48 @@ reports, one adapting the pipeline to their own model. Decided with the user
 - [x] ~~Find the generator of every article figure. All found. The `rwre_p0.*_pipeline_*`
       figures are commented out in `main.tex`. `perc_exploration` is experiment 58's
       (the layered algorithm), not 51's (the stack)~~
-- [ ] Move `rwre_step.py` (Fig. `fig:rwre-dynamics` (a)) from the article's `images/`
-      into `experiments/50_rwre_lazy_long_omega/`, so every figure's script is in the repo
-- [ ] Commit the small results behind each article number. Include `pilot.json`,
-      `constants.json` and `plan.json` as well as `final.json`, `answer.json`,
-      `report.md` and `local_slope.json`: with the first three, `run.py --seed`
-      redraws the long run at the article's allocation, and without them it cannot.
-      Data (`.npz`) stays out. Needs a narrow `.gitignore` exception or a `results/` folder
+- [x] ~~Copy `rwre_step.py` into the repo: `experiments/50_rwre_lazy_long_omega/plot_step.py`
+      (2026-12-04; redraws the article's PDF pixel for pixel at 60 dpi). The article's copy
+      in `images/` is untouched~~
+- [x] ~~Commit the small results behind each article number (2026-12-04): all 34 studies in
+      `experiments/<exp>/results/<study>/`, 2.4 MB. 54's `gsusc_d4` has no `local_slope.json`
+      (`local_slope.py` was never run on it)~~
 - [x] ~~`plan.py` stored `recipe_path` as an absolute path (`/impa/home/...`), which
       leaked the home directory and pointed nowhere in a clone. There `run.py` silently fell
       back to the pilot's recipe. Fixed (2026-11-24): `tools/artifacts.py`'s
       `repo_relative`/`resolve_repo_path`, used by plan.py, run.py, autopilot.py and pilot.py
       (`reused_from`). Absolute paths in older studies still resolve~~
-- [ ] When publishing the study files above, rewrite their absolute `recipe_path` (in
-      `plan.json`, and in the copy of the plan inside `final.json`/`final_partial.json`)
-      with `repo_relative`, and grep the published files for `/impa/home` before committing
-- [ ] Commit the exact command chain of every article study. They are now only in the
-      gitignored `data/<study>_chain.sh` / `data/<study>.sh` (e.g. 47, 53, 61) or nowhere.
-      Most experiment READMEs give no command for their article run, and two don't name it:
-      53's README does not mention `pilot_gsusc_d2_layers_batched`, and 47's does not
-      mention `pilot_c1_d2_n10m` or `pilot_c1_d3_n1m`.
-      51's "Results" section is about `gsusc_d3_x4_4h`, not the article's `gsusc_d3_explore`
-- [ ] Record the machine (CPU model and threads, GPU model) in each study's files.
-      No study file has it, and the article's "time" columns depend on it
+- [x] ~~Rewrite the published files' absolute paths with `repo_relative`; no `/impa/home`
+      left in `results/` (2026-12-04)~~
+- [x] ~~Commit the command chain of every article study: `experiments/<exp>/results/README.md`
+      (2026-12-04), quoted from the chain scripts, READMEs and logs, each with its source.
+      Not recorded anywhere, so marked as such: the pilot and plan commands of 47, 51, 53
+      and 61 (their settings are in `pilot.json`/`plan.json`), and the `--p` list of 14's
+      first 2h sweep. READMEs of 47, 51 and 53 now name their article study.
+      `write_artifact` records the command in every new file (`provenance.command`)~~
+- [x] ~~Record the machine. Done for new runs: `write_artifact` stamps `provenance.machine`
+      (CPU, logical CPUs, numba threads, GPU, CUDA runtime) and `provenance.versions`
+      (2026-12-04). For the 34 article studies the host is in `results/README.md` where an
+      experiment README names it; **not recorded** for 14 (all 21), 47, 51 and 53. The user
+      does not remember them (2026-12-04): they stay "not recorded"~~
 - [x] ~~Commit the accepted `*_final.json` recipe of every article run (all 34 tracked,
       checked 2026-11-24)~~
-- [ ] State reproducibility honestly: same recipe + seed + pinned versions should
-      give the same draws on CPU; GPU draws only on the same cupy/CUDA version
-      (`requirements.txt` comment). Check on one CPU run before claiming it
+- [x] ~~State reproducibility honestly (2026-12-04, `ARTICLE.md` "Repeating a run"). CPU
+      checked: replicate 1 of 51's `gsusc_d3_explore` and 56's `tau_leath_d2_9h` redrawn at
+      their smallest scale on 4 threads (originals: 30) match all six stored summaries
+      exactly. Found on the way: autopilot studies (28 of 34) draw their long run from child 1
+      of the seed, so `run.py --seed S` alone drew other samples; added `run.py --spawn-key`.
+      GPU not checked~~
 - [x] ~~Map the article's Steps 1–5 to commands (`ARTICLE.md`, "How to read a row"):
       Step 5 is `report.py`'s `joint_refit`~~
-- [ ] Map the checks A1–A6 to the article's assumption numbers
+- [x] ~~Map the checks A1–A6 to the article's assumptions: `ARTICLE.md`, "The checks of
+      Step 4" (2026-12-04). (Ak) is the k-th assumption of Subsection "Definitions and
+      assumptions". The article itself never says so: suggest tagging the six assumptions
+      (A1)–(A6) in `main.tex`~~
 - [ ] Add a `LICENSE` and a `CITATION.cff`
-- [ ] `derivations/` is local only (user, 2026-12-04; untracked in `6af65d4`, still in
-      history). Replace the references to it with references to the article, or drop them:
+- [x] ~~`derivations/` is local only (user, 2026-12-04; untracked in `6af65d4`, still in
+      history). References replaced by the article's definitions or dropped (2026-12-04),
+      except `plans/`, which moves out with the internal notes (P2):
       `tools/loglog.py`, `tools/wilson.py`, `tools/README.md`,
       `models/percolation_susceptibility_hybrid.py`, `CATALOG.md`, `PLAN.md`, the READMEs
       of experiments 00 and 61
