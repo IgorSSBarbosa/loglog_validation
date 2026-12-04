@@ -28,6 +28,8 @@ from __future__ import annotations
 
 import json
 import os
+import platform
+import sys
 import time
 import warnings
 from pathlib import Path
@@ -173,6 +175,50 @@ def artifact_path(run_dir, kind: str) -> Path:
     return Path(run_dir) / ARTIFACTS[kind]
 
 
+def _cpu_model() -> str:
+    try:
+        for line in Path("/proc/cpuinfo").read_text().splitlines():
+            if line.startswith("model name"):
+                return line.split(":", 1)[1].strip()
+    except OSError:     # not Linux: fall through to what platform knows
+        pass
+    return platform.processor() or platform.machine()
+
+
+def provenance() -> dict:
+    """The command and machine behind an artifact (user, 2026-12-04).
+
+    The article's time columns depend on the machine, and a reader repeating a
+    run needs the exact command, so every artifact records both. Paths inside
+    the repository are written relative to its root (`repo_relative`), so no home
+    directory is published. The GPU is named only when cupy is already imported:
+    a CPU run should not pay for importing it.
+    """
+    argv = [repo_relative(x) if os.sep in x and Path(x).exists() else x
+            for x in sys.argv]
+    if argv:
+        argv[0] = repo_relative(sys.argv[0]) if sys.argv[0] else argv[0]
+    versions = {"python": platform.python_version()}
+    machine = {"cpu": _cpu_model(), "logical_cpus": os.cpu_count(),
+               "os": f"{platform.system()} {platform.release()}"}
+    for name in ("numpy", "numba", "scipy", "cupy"):
+        mod = sys.modules.get(name)
+        if mod is not None:
+            versions[name] = getattr(mod, "__version__", "?")
+    numba = sys.modules.get("numba")
+    if numba is not None:
+        machine["numba_threads"] = numba.get_num_threads()
+    cupy = sys.modules.get("cupy")
+    if cupy is not None:
+        try:
+            dev = cupy.cuda.runtime.getDeviceProperties(cupy.cuda.Device().id)
+            machine["gpu"] = dev["name"].decode() if isinstance(dev["name"], bytes) else dev["name"]
+            machine["cuda_runtime"] = cupy.cuda.runtime.runtimeGetVersion()
+        except cupy.cuda.runtime.CUDARuntimeError:     # cupy installed, no device
+            machine["gpu"] = "none"
+    return {"command": argv, "machine": machine, "versions": versions}
+
+
 def write_artifact(run_dir, kind: str, payload: dict, *,
                    produced_by: str | None = None, recipe=None) -> Path:
     """Write `payload` under the canonical name, stamping provenance inside it.
@@ -190,6 +236,7 @@ def write_artifact(run_dir, kind: str, payload: dict, *,
         body.setdefault("produced_by", produced_by)
     if recipe is not None:
         body.setdefault("recipe", str(recipe))
+    body.setdefault("provenance", provenance())
     # Written aside and renamed into place: `final_partial` is read while a run
     # is still rewriting it (report.py --partial, from another host over NFS),
     # and a reader must see the old file or the new one, never half of either.
