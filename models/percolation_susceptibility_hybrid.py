@@ -42,8 +42,8 @@ GIL while it waits on the device). The GPU thread shares a core with the numba
 threads. A call ends when both sides have finished; experiment 60 measures how
 the wall time splits between them as a function of `cut`.
 
-Batching (user, 2026-11-13; derivations/batched_observable.tex)
----------------------------------------------------------------
+Batching (user, 2026-11-13; the article's Definition "Batched observable")
+--------------------------------------------------------------------------
 With K = ceil(batch_factor * x**batch_exponent) (percolation_tau_leath's
 n_clusters), one sample is the mean of K independent copies of Y, each on its
 own lattice (its own seed): Z = (1/K) sum_r Y^(r). E Z = E Y, so gamma, a1

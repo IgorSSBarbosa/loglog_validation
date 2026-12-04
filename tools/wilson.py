@@ -27,8 +27,7 @@ tools/coverage.py) or a bootstrap.
 Why this exists, given that replicate intervals already work. The replicate
 interval estimates its width from R = 5 numbers, which forces the Student
 quantile 2.776 instead of 1.960 and makes every interval 42% wider than
-necessary (see experiments/01_srw/README.md, and derivations/
-allocation_constant_and_coverage.tex Part II). This bound's standard error is a
+necessary (see experiments/01_srw/README.md). This bound's standard error is a
 CLOSED FORM in sigma_inf2, estimable from the raw samples -- 1.7e8 of them at
 k = 256, so its relative error is ~1/sqrt(2n) ~ 5e-5. At that precision
 sigma_se is known rather than estimated, and Phi(alpha) = 1.960 is legitimate.

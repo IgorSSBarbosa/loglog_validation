@@ -50,7 +50,7 @@ model has a known closed form (`MODELS["synthetic"].target_fn`), also the refere
 $\mathbb{E} Y_i$ curve (dashed) for comparison. `data/<tag>/gamma_estimates.json` (four
 $\hat\gamma$ estimators from `tools/loglog.py`: all-points OLS, two-point/$m{=}2$,
 drop-leading-$m_0$ sweep, and a maximum-likelihood estimator — see
-`derivations/mle_gamma_estimator.tex` for its derivation) is always written; the
+`tools/loglog.py`'s `gamma_mle`) is always written; the
 `--estimates` flag additionally saves `data/<tag>/estimates.png`, the four-estimator
 comparison chart (same folder as `samples.npz`/`samples_meta.json`/`plot.png` — everything
 about one run in one place; `data/` is gitignored, copy a plot into `images/` to keep
