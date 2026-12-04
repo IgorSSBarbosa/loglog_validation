@@ -1,0 +1,66 @@
+{
+  "artifact": "plan",
+  "bias": 0.0004563853553734586,
+  "budget": 28857950421356.105,
+  "constants_at_plan_time": {
+    "a1": {
+      "origin": null,
+      "se": 0.12735161096084702,
+      "source": "pilot, 5 replicates, pooled then refitted once",
+      "value": -1.348645311635546
+    },
+    "cv": {
+      "origin": null,
+      "se": 4.689802930270423e-05,
+      "source": "pilot, mean over 6 scales, spread 0.3908-0.4239",
+      "value": 0.39790356317274767
+    },
+    "d": {
+      "origin": null,
+      "se": 0.0019201980058852748,
+      "source": "pilot cost probe, mean of 5 independent affine fits over 6 scales (4..128), se from their spread",
+      "value": 3.071822020667662
+    },
+    "omega1": {
+      "origin": null,
+      "se": 0.07139415249341632,
+      "source": "pilot, 5 replicates, pooled then refitted once",
+      "value": 2.354220956915072
+    }
+  },
+  "cost": 28857711979104.465,
+  "cost_fit": {
+    "a": 5.667138476343523e-09,
+    "b": 1.1227456280341353e-10,
+    "converged": true,
+    "d": 3.071822020667662,
+    "rel_rmse": 0.034365038759930376
+  },
+  "cost_ratio": 0.6433050467114715,
+  "created": "2026-11-18T14:00:32",
+  "feasible": true,
+  "m": 6,
+  "m0": 3,
+  "max_scale": null,
+  "n": 121026,
+  "produced_by": "src/study/plan.py",
+  "recipe_path": "experiments/47_perc_c1_largest_cluster/recipes/samples_pilot_c1_d3_n1m_final.json",
+  "replicates": 5,
+  "rho": 2.0,
+  "rmse": 0.0006032245507555351,
+  "scales": [
+    16,
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "sd": 0.00039445185515454113,
+  "seconds": 3239.9911111873903,
+  "throughput": 5729741568.920709,
+  "throughput_source": "cost-hat over the planned window: kappa0 = 5.67e-09 s, kappa1 = 1.12e-10 s, d = 3.072, fitted to the median of 5 probe(s), rel rmse 0.034",
+  "total_cost": 144288559895522.3,
+  "total_seconds": 16199.955555936951,
+  "work": 18564311752703.99
+}

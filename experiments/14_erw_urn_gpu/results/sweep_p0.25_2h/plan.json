@@ -1,0 +1,61 @@
+{
+  "artifact": "plan",
+  "bias": 4.120623786921833e-06,
+  "budget": 1090868469721000.2,
+  "capped": false,
+  "constants_at_plan_time": {
+    "a1": {
+      "origin": null,
+      "se": 0.0049759873007195156,
+      "source": "pilot, 3 replicates, pooled then refitted once",
+      "value": -0.8624394604466477
+    },
+    "cv": {
+      "origin": null,
+      "se": 7.892929616032453e-05,
+      "source": "pilot, mean over 11 scales, spread 0.7557-1.1294",
+      "value": 0.8203383058605028
+    },
+    "d": {
+      "origin": null,
+      "se": 0.00031050871811248633,
+      "source": "cost re-fit, 30,969,008 samples on the planned window 16384..524288",
+      "value": 1.0028306283312272
+    },
+    "omega1": {
+      "origin": null,
+      "se": 0.003213212175659184,
+      "source": "pilot, 3 replicates, pooled then refitted once",
+      "value": 1.1228540619437606
+    }
+  },
+  "cost": 1090868468652208.9,
+  "cost_ratio": 0.9651166083952825,
+  "created": "2026-11-01T14:19:37",
+  "feasible": true,
+  "m": 6,
+  "m0": 13,
+  "m0_uncapped": 13,
+  "max_scale": 536870912.0,
+  "n": 1019980078,
+  "produced_by": "src/study/plan.py",
+  "recipe_path": "experiments/14_erw_urn_gpu/recipes/samples_sweep_p0.25_2h_final.json",
+  "replicates": 3,
+  "rho": 2.0,
+  "rmse": 9.769843508860601e-06,
+  "scales": [
+    16384,
+    32768,
+    65536,
+    131072,
+    262144,
+    524288
+  ],
+  "sd": 8.858346448083841e-06,
+  "seconds": 2361.6666660519472,
+  "throughput": 445793342390.2667,
+  "throughput_source": "the cost re-fit on 16384..524288, cost_refit.json",
+  "total_cost": 3272605405956626.5,
+  "total_seconds": 7084.999998155841,
+  "work": 1052815276670975.4
+}

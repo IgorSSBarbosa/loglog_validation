@@ -1,0 +1,26 @@
+{
+  "a1": {
+    "origin": null,
+    "se": 0.031800352526338414,
+    "source": "pilot, 5 replicates, pooled then refitted once",
+    "value": -0.39194635834639757
+  },
+  "cv": {
+    "origin": null,
+    "se": 0.0024358915169936032,
+    "source": "pilot, mean over 8 scales, spread 3.5603-3.8714",
+    "value": 3.7137366929877373
+  },
+  "d": {
+    "origin": null,
+    "se": 0.11866226848755117,
+    "source": "pilot cost probe, affine fit over 8 scales (4..512)",
+    "value": 1.5194150504201744
+  },
+  "omega1": {
+    "origin": null,
+    "se": 0.08807463821007411,
+    "source": "pilot, 5 replicates, pooled then refitted once",
+    "value": 0.5144011716416835
+  }
+}

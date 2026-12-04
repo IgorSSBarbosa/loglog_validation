@@ -1,0 +1,60 @@
+{
+  "artifact": "plan",
+  "bias": 1.8229489545553158e-05,
+  "budget": 202103459483704.06,
+  "capped": false,
+  "constants_at_plan_time": {
+    "a1": {
+      "origin": null,
+      "se": 0.0016762435436356827,
+      "source": "pilot, 3 replicates, pooled then refitted once",
+      "value": -0.3204806138632811
+    },
+    "cv": {
+      "origin": null,
+      "se": 0.0002145340372124699,
+      "source": "pilot, mean over 11 scales, spread 0.7535-0.7777",
+      "value": 0.7573830870565131
+    },
+    "d": {
+      "origin": null,
+      "se": 0.010070354034928853,
+      "source": "pilot cost probe, mean of 5 independent affine fits over 11 scales (4..4096), se from their spread",
+      "value": 0.9967772617746796
+    },
+    "omega1": {
+      "origin": null,
+      "se": 0.004629543285679347,
+      "source": "pilot, 3 replicates, pooled then refitted once",
+      "value": 0.809376505924003
+    }
+  },
+  "cost": 202103457505551.8,
+  "cost_ratio": 1.0435746740765295,
+  "created": "2026-10-29T10:34:05",
+  "feasible": true,
+  "m": 6,
+  "m0": 14,
+  "m0_uncapped": 14,
+  "max_scale": 268435456.0,
+  "n": 102166094,
+  "produced_by": "src/study/plan.py",
+  "recipe_path": "experiments/46_pipeline_erwurn_gpu/recipes/samples_pipeline_p0.6_1h_missouri_final.json",
+  "replicates": 3,
+  "rho": 2.0,
+  "rmse": 3.162431693252771e-05,
+  "scales": [
+    32768,
+    65536,
+    131072,
+    262144,
+    524288,
+    1048576
+  ],
+  "sd": 2.5841500195567724e-05,
+  "seconds": 1198.3333235608948,
+  "throughput": 176002824630.93695,
+  "total_cost": 606310372516655.5,
+  "total_seconds": 3594.9999706826843,
+  "work": 210910049796095.97
+}

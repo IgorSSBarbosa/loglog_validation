@@ -1,0 +1,1314 @@
+{
+  "analysis": {
+    "R": [
+      5,
+      5,
+      5,
+      10,
+      10,
+      10,
+      5,
+      5,
+      5
+    ],
+    "ds": [
+      -0.003988065852036371,
+      -0.0012189186305917588,
+      -0.000452032902749977,
+      -0.00022703205928920056,
+      0.0002002199428616791,
+      -0.0004889761456894348,
+      6.212059123355054e-05
+    ],
+    "ds_resolved": [
+      true,
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ],
+    "fits": {
+      "log": {
+        "c": 0.01643183951348572,
+        "chi2": 147.20197075495375,
+        "dof": 6,
+        "gamma": 1.8927117894375791,
+        "model": "gamma + c / ln i",
+        "p_value": 3.020197537835697e-29,
+        "se_c": 0.0005335042220986159,
+        "se_gamma": 0.00013738887190538487
+      },
+      "power": {
+        "c": 0.1423863174331986,
+        "chi2": 6.601105517849582,
+        "dof": 5,
+        "gamma": 1.8958427675057552,
+        "model": "gamma + c i^-omega",
+        "omega": 1.5269475946299556,
+        "omega_on_bound": false,
+        "p_value": 0.2520362258631964,
+        "se_c": 0.03495530354086481,
+        "se_gamma": 6.931554139634636e-05,
+        "se_omega": 0.11610589207486129
+      }
+    },
+    "log_y": [
+      3.5327579938595255,
+      4.850993397630391,
+      6.16646448480003,
+      7.481090681957542,
+      8.795403553782991,
+      10.109559058976648,
+      11.423853346059193,
+      12.737808700704988,
+      14.051807114063454
+    ],
+    "n_mismatch": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rho": 2.0,
+    "s": [
+      1.9018116797444877,
+      1.8978236138924514,
+      1.8966046952618587,
+      1.8961526623591087,
+      1.8959256302998195,
+      1.8961258502426812,
+      1.89563687409699,
+      1.8956989946882234
+    ],
+    "scales": [
+      8,
+      16,
+      32,
+      64,
+      128,
+      256,
+      512,
+      1024,
+      2048
+    ],
+    "se_ds": [
+      0.00028548596890362203,
+      0.0003012540290179981,
+      0.000260485403916318,
+      0.00020071464096032556,
+      0.00019491120646925047,
+      0.00028079830346788663,
+      0.00026717092659639906
+    ],
+    "se_log_y": [
+      9.467824153222482e-05,
+      7.417123824733436e-05,
+      9.049053181286846e-05,
+      7.312667123665037e-05,
+      5.496755019221954e-05,
+      4.384598212285696e-05,
+      8.684054144392422e-05,
+      7.612503050201439e-05,
+      5.9778938481902084e-05
+    ],
+    "se_s": [
+      0.00017351574609878457,
+      0.00016880092358042832,
+      0.00016784965620988458,
+      0.000131980511789858,
+      0.00010144004973506237,
+      0.0001403479791440213,
+      0.0001666066053559932,
+      0.00013964022416918607
+    ],
+    "se_s_clt": [
+      0.00017932524252450675,
+      0.00017108566436592482,
+      0.00014598234730208465,
+      0.00011830948057672439,
+      0.0001180582979683706,
+      0.000144424887535058,
+      0.0001667370679851567,
+      0.00016679299676537103
+    ],
+    "se_w": [
+      0.43197348708932165,
+      1.1153439428404819,
+      1.93159149668712,
+      null,
+      null,
+      null
+    ],
+    "w": [
+      1.7100874106295942,
+      1.4311021284459295,
+      0.993531752467027,
+      null,
+      null,
+      null
+    ],
+    "w_resolved": [
+      true,
+      false,
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "artifact": "local_slope",
+  "cells": [
+    {
+      "cv": 0.22630547387251135,
+      "drawn_seconds": 0.6153238310944289,
+      "key": "pilot:0",
+      "n": 1242215,
+      "scale": 8,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            0
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 0 (had n = 10,000,000)",
+      "y_bar": 34.21941612361789
+    },
+    {
+      "cv": 0.22633260236532976,
+      "drawn_seconds": 0.04478450189344585,
+      "key": "pilot:1",
+      "n": 1242215,
+      "scale": 8,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            1
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 1 (had n = 10,000,000)",
+      "y_bar": 34.22023723751524
+    },
+    {
+      "cv": 0.22641619032812238,
+      "drawn_seconds": 0.0448922710493207,
+      "key": "pilot:2",
+      "n": 1242215,
+      "scale": 8,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            2
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 2 (had n = 10,000,000)",
+      "y_bar": 34.22735999806797
+    },
+    {
+      "cv": 0.2265828817331383,
+      "drawn_seconds": 0.04469472402706742,
+      "key": "pilot:3",
+      "n": 1242215,
+      "scale": 8,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            3
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 3 (had n = 10,000,000)",
+      "y_bar": 34.20732964905431
+    },
+    {
+      "cv": 0.22644684203090254,
+      "drawn_seconds": 0.04436463606543839,
+      "key": "pilot:4",
+      "n": 1242215,
+      "scale": 8,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            4
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 4 (had n = 10,000,000)",
+      "y_bar": 34.21671610792013
+    },
+    {
+      "cv": 0.21126624576150596,
+      "drawn_seconds": 0.0853447001427412,
+      "key": "pilot:0",
+      "n": 1242215,
+      "scale": 16,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            5
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 0 (had n = 10,000,000)",
+      "y_bar": 127.88748083061306
+    },
+    {
+      "cv": 0.21147260436587725,
+      "drawn_seconds": 0.07134272693656385,
+      "key": "pilot:1",
+      "n": 1242215,
+      "scale": 16,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            6
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 1 (had n = 10,000,000)",
+      "y_bar": 127.83457533518755
+    },
+    {
+      "cv": 0.21153641555485847,
+      "drawn_seconds": 0.06966415303759277,
+      "key": "pilot:2",
+      "n": 1242215,
+      "scale": 16,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            7
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 2 (had n = 10,000,000)",
+      "y_bar": 127.8654033319514
+    },
+    {
+      "cv": 0.21132028558266525,
+      "drawn_seconds": 0.07166882301680744,
+      "key": "pilot:3",
+      "n": 1242215,
+      "scale": 16,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            8
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 3 (had n = 10,000,000)",
+      "y_bar": 127.8644252403972
+    },
+    {
+      "cv": 0.21149611498942805,
+      "drawn_seconds": 0.06971882982179523,
+      "key": "pilot:4",
+      "n": 1242215,
+      "scale": 16,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            9
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 4 (had n = 10,000,000)",
+      "y_bar": 127.8848717814549
+    },
+    {
+      "cv": 0.2065129384897968,
+      "drawn_seconds": 0.17349340789951384,
+      "key": "pilot:0",
+      "n": 1242215,
+      "scale": 32,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            10
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 0 (had n = 10,000,000)",
+      "y_bar": 476.48218625600236
+    },
+    {
+      "cv": 0.2069038961282044,
+      "drawn_seconds": 0.17015039804391563,
+      "key": "pilot:1",
+      "n": 1242215,
+      "scale": 32,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            11
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 1 (had n = 10,000,000)",
+      "y_bar": 476.341320946857
+    },
+    {
+      "cv": 0.20644190280662872,
+      "drawn_seconds": 0.17122652707621455,
+      "key": "pilot:2",
+      "n": 1242215,
+      "scale": 32,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            12
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 2 (had n = 10,000,000)",
+      "y_bar": 476.584564668757
+    },
+    {
+      "cv": 0.20629789010232935,
+      "drawn_seconds": 0.16997276106849313,
+      "key": "pilot:3",
+      "n": 1242215,
+      "scale": 32,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            13
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 3 (had n = 10,000,000)",
+      "y_bar": 476.5644095426315
+    },
+    {
+      "cv": 0.20642113716988905,
+      "drawn_seconds": 0.1703869248740375,
+      "key": "pilot:4",
+      "n": 1242215,
+      "scale": 32,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            14
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 4 (had n = 10,000,000)",
+      "y_bar": 476.51984237833227
+    },
+    {
+      "cv": 0.20471484431582165,
+      "drawn_seconds": 0.5888661579228938,
+      "key": "pilot:0",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            15
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 0 (had n = 10,000,000)",
+      "y_bar": 1774.1320061342037
+    },
+    {
+      "cv": 0.2048093256770296,
+      "drawn_seconds": 0.5885938568972051,
+      "key": "pilot:1",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            16
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 1 (had n = 10,000,000)",
+      "y_bar": 1774.1175666048148
+    },
+    {
+      "cv": 0.2044523686148602,
+      "drawn_seconds": 0.5892999018542469,
+      "key": "pilot:2",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            17
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 2 (had n = 10,000,000)",
+      "y_bar": 1774.6684076427994
+    },
+    {
+      "cv": 0.2045794023087715,
+      "drawn_seconds": 0.5883276690728962,
+      "key": "pilot:3",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            18
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 3 (had n = 10,000,000)",
+      "y_bar": 1774.0188115583856
+    },
+    {
+      "cv": 0.20510016363264327,
+      "drawn_seconds": 0.5887071611359715,
+      "key": "pilot:4",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            19
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 4 (had n = 10,000,000)",
+      "y_bar": 1773.59146766059
+    },
+    {
+      "cv": 0.2046694373466215,
+      "key": "final:0",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            0
+          ]
+        }
+      ],
+      "source": "final replicate 0",
+      "y_bar": 1773.878995987007
+    },
+    {
+      "cv": 0.20451618460873527,
+      "key": "final:1",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            1
+          ]
+        }
+      ],
+      "source": "final replicate 1",
+      "y_bar": 1774.4033512717203
+    },
+    {
+      "cv": 0.20449836713998323,
+      "key": "final:2",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            2
+          ]
+        }
+      ],
+      "source": "final replicate 2",
+      "y_bar": 1774.7182862869954
+    },
+    {
+      "cv": 0.20501159423544388,
+      "key": "final:3",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            3
+          ]
+        }
+      ],
+      "source": "final replicate 3",
+      "y_bar": 1773.6311685175272
+    },
+    {
+      "cv": 0.2043849402019992,
+      "key": "final:4",
+      "n": 1242215,
+      "scale": 64,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            4
+          ]
+        }
+      ],
+      "source": "final replicate 4",
+      "y_bar": 1774.5881799849462
+    },
+    {
+      "cv": 0.20416127891117955,
+      "drawn_seconds": 2.4558675300795585,
+      "key": "pilot:0",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            20
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 0 (had n = 10,000,000)",
+      "y_bar": 6604.582726822651
+    },
+    {
+      "cv": 0.20391354810338502,
+      "drawn_seconds": 2.4707807628437877,
+      "key": "pilot:1",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            21
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 1 (had n = 10,000,000)",
+      "y_bar": 6604.64328155754
+    },
+    {
+      "cv": 0.2039070866813162,
+      "drawn_seconds": 2.4625390861183405,
+      "key": "pilot:2",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            22
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 2 (had n = 10,000,000)",
+      "y_bar": 6603.835336073063
+    },
+    {
+      "cv": 0.20416554219829663,
+      "drawn_seconds": 2.4528326529543847,
+      "key": "pilot:3",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            23
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 3 (had n = 10,000,000)",
+      "y_bar": 6603.67801065033
+    },
+    {
+      "cv": 0.20418618272132216,
+      "drawn_seconds": 2.45563055598177,
+      "key": "pilot:4",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            24
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 4 (had n = 10,000,000)",
+      "y_bar": 6602.820151906071
+    },
+    {
+      "cv": 0.20391605828978043,
+      "key": "final:0",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            0
+          ]
+        }
+      ],
+      "source": "final replicate 0",
+      "y_bar": 6605.865803423723
+    },
+    {
+      "cv": 0.20424844411565216,
+      "key": "final:1",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            1
+          ]
+        }
+      ],
+      "source": "final replicate 1",
+      "y_bar": 6601.573127035175
+    },
+    {
+      "cv": 0.20427148042402835,
+      "key": "final:2",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            2
+          ]
+        }
+      ],
+      "source": "final replicate 2",
+      "y_bar": 6603.600833189102
+    },
+    {
+      "cv": 0.2038431037807459,
+      "key": "final:3",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            3
+          ]
+        }
+      ],
+      "source": "final replicate 3",
+      "y_bar": 6604.185934801946
+    },
+    {
+      "cv": 0.20415217080256953,
+      "key": "final:4",
+      "n": 1242215,
+      "scale": 128,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            4
+          ]
+        }
+      ],
+      "source": "final replicate 4",
+      "y_bar": 6603.416043921543
+    },
+    {
+      "cv": 0.20350028130058886,
+      "drawn_seconds": 10.911525901174173,
+      "key": "pilot:0",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            25
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 0 (had n = 10,000,000)",
+      "y_bar": 24577.673835044658
+    },
+    {
+      "cv": 0.20387624699604362,
+      "drawn_seconds": 10.869893284048885,
+      "key": "pilot:1",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            26
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 1 (had n = 10,000,000)",
+      "y_bar": 24573.752389884197
+    },
+    {
+      "cv": 0.20396626891522243,
+      "drawn_seconds": 10.89678279007785,
+      "key": "pilot:2",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            27
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 2 (had n = 10,000,000)",
+      "y_bar": 24577.4650636162
+    },
+    {
+      "cv": 0.20382419665489773,
+      "drawn_seconds": 10.894268199102953,
+      "key": "pilot:3",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            28
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 3 (had n = 10,000,000)",
+      "y_bar": 24576.23146959262
+    },
+    {
+      "cv": 0.20368533622025234,
+      "drawn_seconds": 10.899844588944688,
+      "key": "pilot:4",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111750,
+          "spawn_key": [
+            29
+          ]
+        }
+      ],
+      "source": "redraw of pilot replicate 4 (had n = 10,000,000)",
+      "y_bar": 24578.819094118167
+    },
+    {
+      "cv": 0.20354246457095607,
+      "key": "final:0",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            0
+          ]
+        }
+      ],
+      "source": "final replicate 0",
+      "y_bar": 24583.595227879232
+    },
+    {
+      "cv": 0.2038883330287937,
+      "key": "final:1",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            1
+          ]
+        }
+      ],
+      "source": "final replicate 1",
+      "y_bar": 24579.913300032604
+    },
+    {
+      "cv": 0.20383363870086155,
+      "key": "final:2",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            2
+          ]
+        }
+      ],
+      "source": "final replicate 2",
+      "y_bar": 24572.23587543219
+    },
+    {
+      "cv": 0.20402446494127255,
+      "key": "final:3",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            3
+          ]
+        }
+      ],
+      "source": "final replicate 3",
+      "y_bar": 24574.46045249816
+    },
+    {
+      "cv": 0.20392068829681842,
+      "key": "final:4",
+      "n": 1242215,
+      "scale": 256,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            4
+          ]
+        }
+      ],
+      "source": "final replicate 4",
+      "y_bar": 24574.069599062965
+    },
+    {
+      "cv": 0.20376366019749076,
+      "key": "final:0",
+      "n": 1242215,
+      "scale": 512,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            0
+          ]
+        }
+      ],
+      "source": "final replicate 0",
+      "y_bar": 91476.06956283735
+    },
+    {
+      "cv": 0.20379134873784213,
+      "key": "final:1",
+      "n": 1242215,
+      "scale": 512,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            1
+          ]
+        }
+      ],
+      "source": "final replicate 1",
+      "y_bar": 91474.6160479466
+    },
+    {
+      "cv": 0.20371296270060024,
+      "key": "final:2",
+      "n": 1242215,
+      "scale": 512,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            2
+          ]
+        }
+      ],
+      "source": "final replicate 2",
+      "y_bar": 91473.85310594382
+    },
+    {
+      "cv": 0.20327536885123756,
+      "key": "final:3",
+      "n": 1242215,
+      "scale": 512,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            3
+          ]
+        }
+      ],
+      "source": "final replicate 3",
+      "y_bar": 91506.99567788185
+    },
+    {
+      "cv": 0.20374113759642926,
+      "key": "final:4",
+      "n": 1242215,
+      "scale": 512,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            4
+          ]
+        }
+      ],
+      "source": "final replicate 4",
+      "y_bar": 91458.27164782264
+    },
+    {
+      "cv": 0.20376471182943062,
+      "key": "final:0",
+      "n": 1242215,
+      "scale": 1024,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            0
+          ]
+        }
+      ],
+      "source": "final replicate 0",
+      "y_bar": 340364.3297891267
+    },
+    {
+      "cv": 0.20368038942787525,
+      "key": "final:1",
+      "n": 1242215,
+      "scale": 1024,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            1
+          ]
+        }
+      ],
+      "source": "final replicate 1",
+      "y_bar": 340384.06492354383
+    },
+    {
+      "cv": 0.20345343168340613,
+      "key": "final:2",
+      "n": 1242215,
+      "scale": 1024,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            2
+          ]
+        }
+      ],
+      "source": "final replicate 2",
+      "y_bar": 340458.25138965476
+    },
+    {
+      "cv": 0.2039871523070542,
+      "key": "final:3",
+      "n": 1242215,
+      "scale": 1024,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            3
+          ]
+        }
+      ],
+      "source": "final replicate 3",
+      "y_bar": 340295.80942026945
+    },
+    {
+      "cv": 0.20352489389524425,
+      "key": "final:4",
+      "n": 1242215,
+      "scale": 1024,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            4
+          ]
+        }
+      ],
+      "source": "final replicate 4",
+      "y_bar": 340381.8747245847
+    },
+    {
+      "cv": 0.2040199193498226,
+      "key": "final:0",
+      "n": 1242215,
+      "scale": 2048,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            0
+          ]
+        }
+      ],
+      "source": "final replicate 0",
+      "y_bar": 1266259.0154119858
+    },
+    {
+      "cv": 0.2039382483229086,
+      "key": "final:1",
+      "n": 1242215,
+      "scale": 2048,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            1
+          ]
+        }
+      ],
+      "source": "final replicate 1",
+      "y_bar": 1266570.8667903703
+    },
+    {
+      "cv": 0.20377754488806657,
+      "key": "final:2",
+      "n": 1242215,
+      "scale": 2048,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            2
+          ]
+        }
+      ],
+      "source": "final replicate 2",
+      "y_bar": 1266622.0721316359
+    },
+    {
+      "cv": 0.203580268647364,
+      "key": "final:3",
+      "n": 1242215,
+      "scale": 2048,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            3
+          ]
+        }
+      ],
+      "source": "final replicate 3",
+      "y_bar": 1266599.43604529
+    },
+    {
+      "cv": 0.20365159528657192,
+      "key": "final:4",
+      "n": 1242215,
+      "scale": 2048,
+      "seeds": [
+        {
+          "entropy": 2026111749,
+          "spawn_key": [
+            4
+          ]
+        }
+      ],
+      "source": "final replicate 4",
+      "y_bar": 1266697.9426983253
+    }
+  ],
+  "complete": true,
+  "created": "2026-11-18T14:29:00",
+  "d": 2.123196911070436,
+  "drawn_cells": 0,
+  "elapsed_seconds": 0.005572198890149593,
+  "ladder": [
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512,
+    1024,
+    2048
+  ],
+  "min_scale": 8,
+  "model": "percolation_c1_gpu",
+  "n": 1242215,
+  "params": {
+    "dim": 2,
+    "geometry": "torus"
+  },
+  "per_scale": [
+    {
+      "R": 5,
+      "n": 1242215,
+      "scale": 8,
+      "sources": [
+        "redraw of pilot replicate 0 (had n = 10,000,000)",
+        "redraw of pilot replicate 1 (had n = 10,000,000)",
+        "redraw of pilot replicate 2 (had n = 10,000,000)",
+        "redraw of pilot replicate 3 (had n = 10,000,000)",
+        "redraw of pilot replicate 4 (had n = 10,000,000)"
+      ]
+    },
+    {
+      "R": 5,
+      "n": 1242215,
+      "scale": 16,
+      "sources": [
+        "redraw of pilot replicate 0 (had n = 10,000,000)",
+        "redraw of pilot replicate 1 (had n = 10,000,000)",
+        "redraw of pilot replicate 2 (had n = 10,000,000)",
+        "redraw of pilot replicate 3 (had n = 10,000,000)",
+        "redraw of pilot replicate 4 (had n = 10,000,000)"
+      ]
+    },
+    {
+      "R": 5,
+      "n": 1242215,
+      "scale": 32,
+      "sources": [
+        "redraw of pilot replicate 0 (had n = 10,000,000)",
+        "redraw of pilot replicate 1 (had n = 10,000,000)",
+        "redraw of pilot replicate 2 (had n = 10,000,000)",
+        "redraw of pilot replicate 3 (had n = 10,000,000)",
+        "redraw of pilot replicate 4 (had n = 10,000,000)"
+      ]
+    },
+    {
+      "R": 10,
+      "n": 1242215,
+      "scale": 64,
+      "sources": [
+        "redraw of pilot replicate 0 (had n = 10,000,000)",
+        "redraw of pilot replicate 1 (had n = 10,000,000)",
+        "redraw of pilot replicate 2 (had n = 10,000,000)",
+        "redraw of pilot replicate 3 (had n = 10,000,000)",
+        "redraw of pilot replicate 4 (had n = 10,000,000)",
+        "final replicate 0",
+        "final replicate 1",
+        "final replicate 2",
+        "final replicate 3",
+        "final replicate 4"
+      ]
+    },
+    {
+      "R": 10,
+      "n": 1242215,
+      "scale": 128,
+      "sources": [
+        "redraw of pilot replicate 0 (had n = 10,000,000)",
+        "redraw of pilot replicate 1 (had n = 10,000,000)",
+        "redraw of pilot replicate 2 (had n = 10,000,000)",
+        "redraw of pilot replicate 3 (had n = 10,000,000)",
+        "redraw of pilot replicate 4 (had n = 10,000,000)",
+        "final replicate 0",
+        "final replicate 1",
+        "final replicate 2",
+        "final replicate 3",
+        "final replicate 4"
+      ]
+    },
+    {
+      "R": 10,
+      "n": 1242215,
+      "scale": 256,
+      "sources": [
+        "redraw of pilot replicate 0 (had n = 10,000,000)",
+        "redraw of pilot replicate 1 (had n = 10,000,000)",
+        "redraw of pilot replicate 2 (had n = 10,000,000)",
+        "redraw of pilot replicate 3 (had n = 10,000,000)",
+        "redraw of pilot replicate 4 (had n = 10,000,000)",
+        "final replicate 0",
+        "final replicate 1",
+        "final replicate 2",
+        "final replicate 3",
+        "final replicate 4"
+      ]
+    },
+    {
+      "R": 5,
+      "n": 1242215,
+      "scale": 512,
+      "sources": [
+        "final replicate 0",
+        "final replicate 1",
+        "final replicate 2",
+        "final replicate 3",
+        "final replicate 4"
+      ]
+    },
+    {
+      "R": 5,
+      "n": 1242215,
+      "scale": 1024,
+      "sources": [
+        "final replicate 0",
+        "final replicate 1",
+        "final replicate 2",
+        "final replicate 3",
+        "final replicate 4"
+      ]
+    },
+    {
+      "R": 5,
+      "n": 1242215,
+      "scale": 2048,
+      "sources": [
+        "final replicate 0",
+        "final replicate 1",
+        "final replicate 2",
+        "final replicate 3",
+        "final replicate 4"
+      ]
+    }
+  ],
+  "predicted_seconds": 0.0,
+  "produced_by": "src/study/local_slope.py",
+  "rho": 2.0,
+  "seed": 2026111750,
+  "seeds_used": [
+    2026111750
+  ],
+  "truth": null
+}

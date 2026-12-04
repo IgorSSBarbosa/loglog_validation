@@ -1,0 +1,61 @@
+{
+  "artifact": "plan",
+  "bias": 0.00014965859424020917,
+  "budget": 2919186282185.355,
+  "capped": false,
+  "constants_at_plan_time": {
+    "a1": {
+      "origin": null,
+      "se": 0.014344717456115248,
+      "source": "pilot, 5 replicates, pooled then refitted once",
+      "value": -0.22473064839790333
+    },
+    "cv": {
+      "origin": null,
+      "se": 0.0001763469139424481,
+      "source": "pilot, mean over 13 scales, spread 0.7142-2.4584",
+      "value": 1.5260303298461366
+    },
+    "d": {
+      "origin": null,
+      "se": 0.053063799521893745,
+      "source": "cost re-fit, 330,563 samples on the planned window 8192..262144",
+      "value": 0.9991341002625626
+    },
+    "omega1": {
+      "origin": null,
+      "se": 0.033238244724004676,
+      "source": "pilot, 5 replicates, pooled then refitted once",
+      "value": 0.6576416118412656
+    }
+  },
+  "cost": 2919185771357.7354,
+  "cost_ratio": 1.0,
+  "created": "2026-11-10T10:56:04",
+  "feasible": true,
+  "m": 6,
+  "m0": 12,
+  "m0_uncapped": 12,
+  "max_scale": 16777216.0,
+  "n": 5714618,
+  "produced_by": "src/study/plan.py",
+  "recipe_path": "experiments/56_perc_tau_leath_pipeline/recipes/samples_tau_leath_d3_9h_final.json",
+  "replicates": 5,
+  "rho": 2.0,
+  "rmse": 0.00026620507706182257,
+  "scales": [
+    8192,
+    16384,
+    32768,
+    65536,
+    131072,
+    262144
+  ],
+  "sd": 0.00022015323804917188,
+  "seconds": 5895.199483009943,
+  "throughput": 495180151.2011382,
+  "throughput_source": "the cost re-fit on 8192..262144, cost_refit.json",
+  "total_cost": 14595928856788.676,
+  "total_seconds": 29475.997415049715,
+  "work": 2919185771357.7354
+}

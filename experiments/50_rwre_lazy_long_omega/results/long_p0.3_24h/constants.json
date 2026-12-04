@@ -1,0 +1,26 @@
+{
+  "a1": {
+    "origin": "experiments/19_rwre_lazy_omega/data/omega_p0.3_n4e6",
+    "se": 0.17722649229646503,
+    "source": "19 omega_p0.3_n4e6 (draws at cap 2^15; cap changes no draw), eq. (pilot-fit) on ln Ybar with omega1 fixed at the borrowed 0.2552, scales 16384..262144 (5 points), chi2 0.6/2; se adds omega1's through da1/domega1 = -6.15 [reused from pilot_p0.3_pool]",
+    "value": -1.9613129306165624
+  },
+  "cv": {
+    "origin": "experiments/19_rwre_lazy_omega/data/omega_p0.3_n4e6",
+    "se": 0.0008244066841080033,
+    "source": "19 omega_p0.3_n4e6 (draws at cap 2^15; cap changes no draw), mean over 5 scales 16384..262144 [reused from pilot_p0.3_pool]",
+    "value": 0.7338183923345073
+  },
+  "d": {
+    "origin": "experiments/50_rwre_lazy_long_omega/data/cost_window_p0.3",
+    "se": 0.0351643169725546,
+    "source": "time_window.py, the pooled kernel at 262144..8388608, n = 16384 per scale, host xingu, seed 202611025011; se from the OLS residuals [reused from pilot_p0.3_pool]",
+    "value": 1.4727022180055291
+  },
+  "omega1": {
+    "origin": "experiments/48_rwre_lazy_psmall_sieve/data/sieve_p0.04_3h_cap131072",
+    "se": 0.02322293511830485,
+    "source": "borrowed from p = 0.04: 48 sieve_p0.04_3h_cap131072 local slopes, eq. (pilot-fit) on ln Ybar, gamma free, scales 1024..2097152 (12 points), chi2 11.5/8, p = 0.18 [reused from pilot_p0.3_pool]",
+    "value": 0.2551597405642336
+  }
+}

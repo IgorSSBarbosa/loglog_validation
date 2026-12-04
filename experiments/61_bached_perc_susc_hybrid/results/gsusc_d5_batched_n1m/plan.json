@@ -1,0 +1,59 @@
+{
+  "artifact": "plan",
+  "bias": 0.007571285099757053,
+  "budget": 838092825365.1531,
+  "constants_at_plan_time": {
+    "a1": {
+      "origin": null,
+      "se": 0.031800352526338414,
+      "source": "pilot, 5 replicates, pooled then refitted once",
+      "value": -0.39194635834639757
+    },
+    "cv": {
+      "origin": null,
+      "se": 0.0024358915169936032,
+      "source": "pilot, mean over 8 scales, spread 3.5603-3.8714",
+      "value": 3.7137366929877373
+    },
+    "d": {
+      "origin": null,
+      "se": null,
+      "source": "user override (--d)",
+      "value": 1.8636677795597638
+    },
+    "omega1": {
+      "origin": null,
+      "se": 0.08807463821007411,
+      "source": "pilot, 5 replicates, pooled then refitted once",
+      "value": 0.5144011716416835
+    }
+  },
+  "cost": 838085385241.0721,
+  "cost_ratio": 1.0,
+  "created": "2026-11-16T11:19:12",
+  "feasible": true,
+  "m": 6,
+  "m0": 6,
+  "max_scale": null,
+  "n": 112644,
+  "produced_by": "src/study/plan.py",
+  "recipe_path": "experiments/61_bached_perc_susc_hybrid/recipes/samples_gsusc_d5_batched_n1m_final.json",
+  "replicates": 3,
+  "rho": 2.0,
+  "rmse": 0.008478590532101565,
+  "scales": [
+    128,
+    256,
+    512,
+    1024,
+    2048,
+    4096
+  ],
+  "sd": 0.0038160371262920315,
+  "seconds": 11999.961535656588,
+  "throughput": 69840672.63472404,
+  "throughput_source": "the batched cost probe refitted at --d 1.86367: a + b*i**d, rel rmse 0.29, over this pilot's allocation",
+  "total_cost": 2514256155723.2163,
+  "total_seconds": 35999.88460696976,
+  "work": 838085385241.0721
+}

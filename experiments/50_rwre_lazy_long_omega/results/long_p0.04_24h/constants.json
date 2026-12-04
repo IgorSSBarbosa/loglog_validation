@@ -1,0 +1,26 @@
+{
+  "a1": {
+    "origin": "experiments/48_rwre_lazy_psmall_sieve/data/sieve_p0.04_3h_cap131072",
+    "se": 0.0496596347283538,
+    "source": "48 sieve_p0.04_3h_cap131072 local slopes, eq. (pilot-fit) on ln Ybar, gamma free, scales 1024..2097152 (12 points), chi2 11.5/8, p = 0.18 [reused from pilot_p0.04_pool]",
+    "value": -1.0378023415582427
+  },
+  "cv": {
+    "origin": "experiments/48_rwre_lazy_psmall_sieve/data/sieve_p0.04_3h_cap131072",
+    "se": 0.0006014285230080334,
+    "source": "48 sieve_p0.04_3h_cap131072 long run, mean over 6 scales 65536..2097152 [reused from pilot_p0.04_pool]",
+    "value": 0.7417280029302907
+  },
+  "d": {
+    "origin": "experiments/50_rwre_lazy_long_omega/data/cost_window_p0.04",
+    "se": 0.035124430335498606,
+    "source": "time_window.py, the pooled kernel at 262144..8388608, n = 16384 per scale, host missouri, seed 202611025010; se from the OLS residuals [reused from pilot_p0.04_pool]",
+    "value": 1.4671757501962635
+  },
+  "omega1": {
+    "origin": "experiments/48_rwre_lazy_psmall_sieve/data/sieve_p0.04_3h_cap131072",
+    "se": 0.02322293511830485,
+    "source": "48 sieve_p0.04_3h_cap131072 local slopes, eq. (pilot-fit) on ln Ybar, gamma free, scales 1024..2097152 (12 points), chi2 11.5/8, p = 0.18 [reused from pilot_p0.04_pool]",
+    "value": 0.2551597405642336
+  }
+}
