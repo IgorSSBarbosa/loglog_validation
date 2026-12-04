@@ -936,11 +936,11 @@ reports, one adapting the pipeline to their own model. Decided with the user
       and 61 (their settings are in `pilot.json`/`plan.json`), and the `--p` list of 14's
       first 2h sweep. READMEs of 47, 51 and 53 now name their article study.
       `write_artifact` records the command in every new file (`provenance.command`)~~
-- [ ] Record the machine. Done for new runs: `write_artifact` stamps `provenance.machine`
+- [x] ~~Record the machine. Done for new runs: `write_artifact` stamps `provenance.machine`
       (CPU, logical CPUs, numba threads, GPU, CUDA runtime) and `provenance.versions`
       (2026-12-04). For the 34 article studies the host is in `results/README.md` where an
-      experiment README names it; **not recorded** for 14 (all 21), 47, 51 and 53. Needs the
-      user: those hosts, and the CPU of missouri and orinoco
+      experiment README names it; **not recorded** for 14 (all 21), 47, 51 and 53. The user
+      does not remember them (2026-12-04): they stay "not recorded"~~
 - [x] ~~Commit the accepted `*_final.json` recipe of every article run (all 34 tracked,
       checked 2026-11-24)~~
 - [x] ~~State reproducibility honestly (2026-12-04, `ARTICLE.md` "Repeating a run"). CPU
