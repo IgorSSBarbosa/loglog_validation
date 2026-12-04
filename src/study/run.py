@@ -32,6 +32,7 @@ CLI:
     python3 src/study/run.py --study mystudy --data-root ... --dry-run
     python3 src/study/run.py --study mystudy --data-root ... --close-partial
     python3 src/study/run.py --study mystudy --data-root ... --seed S --more 2
+    python3 src/study/run.py --study mystudy --data-root ... --seed S --spawn-key 1
 
 --close-partial ends a run that died mid-draw on the replicates it finished
 (user, 2026-11-03: experiment 50's p=0.04 host went down after 3 of 5). It
@@ -45,6 +46,14 @@ of 3 replicates, the article's other runs have 5). It must be given the run's
 own --seed and draws children R..R+K-1 of it (`tools/rng.py:spawn`'s skip), so
 the result is the run one call for R+K replicates would have drawn.
 `replicates_added` records it; the plan is left as it was accepted.
+
+--spawn-key K redraws a long run that autopilot.py drew (user, 2026-12-04: the
+companion repo must say how to repeat every article run). autopilot.py draws its
+long run from child 1 of its --seed (`spawn(seed, 4)`: pilot, run, slopes, refit),
+so its final.json records seeds {"entropy": S, "spawn_key": [1, k]}, and
+`--seed S` alone would draw children [k] of S instead: other samples. `--seed S
+--spawn-key 1` starts from that same child. The key is the final.json seeds'
+spawn_key without its last entry.
 """
 
 from __future__ import annotations
@@ -63,7 +72,7 @@ if str(ROOT) not in sys.path:    # run as a script: `tools.*`/`src.*`/`models.*`
 from tools.artifacts import (  # noqa: E402
     artifact_path, load_recipe, read_artifact, resolve_repo_path, write_artifact)
 from tools import progress as P  # noqa: E402
-from tools.rng import seed_record, spawn  # noqa: E402
+from tools.rng import SeedSequence, seed_record, spawn  # noqa: E402
 from tools.summary import replicate_summary, summarize_scale  # noqa: E402
 
 from src.budget.allocation_table import human_time  # noqa: E402
@@ -193,6 +202,9 @@ def _main(argv=None) -> None:
     p.add_argument("--study", required=True)
     p.add_argument("--data-root", type=Path, required=True)
     p.add_argument("--seed", type=int, default=None)
+    p.add_argument("--spawn-key", type=int, nargs="+", default=None, metavar="K",
+                   help="start from this child of --seed: final.json's seeds' "
+                        "spawn_key without its last entry (1 for a run autopilot.py drew)")
     p.add_argument("--keep-samples", action="store_true",
                    help="persist the raw draws as well as the summaries. Off by "
                         "default: a planned run is often hundreds of MB per replicate "
@@ -209,6 +221,10 @@ def _main(argv=None) -> None:
                    help="per-rung probe timings and per-scale draw sizes as well as the phase lines")
     a = p.parse_args(argv)
     P.set_verbose(a.verbose)
+    if a.spawn_key is not None:
+        if a.seed is None:
+            p.error("--spawn-key needs --seed")
+        a.seed = SeedSequence(a.seed, spawn_key=tuple(a.spawn_key))
 
     sd = Path(a.data_root) / a.study
     pj = artifact_path(sd, "plan")
