@@ -128,6 +128,15 @@ class ModelSpec:
     #: stopped there: d = 0.96 to 1.75 between probes of one machine (user,
     #: 2026-10-28, experiment 46). None leaves the probe as it was.
     device_fill: Callable[[], int] | None = None
+    #: "article" for the samplers behind the article's results (ARTICLE.md, "Where
+    #: each part of the article lives"), "template" for the model to copy
+    #: (TUTORIAL.md), "exploratory" for the rest: the test models (srw,
+    #: synthetic), CPU references of GPU samplers, earlier versions. A label for
+    #: readers only; no driver reads it. An article model may import from an
+    #: exploratory one (erw_urn_gpu from erw, percolation_c1_gpu from
+    #: percolation_zd and percolation_zd_gpu, the susceptibility models from
+    #: percolation_susceptibility and percolation_susceptibility_layers_gpu).
+    role: str = "exploratory"
 
 
 MODELS: dict[str, ModelSpec] = {
@@ -183,6 +192,7 @@ MODELS: dict[str, ModelSpec] = {
         latency_bound=True,
     ),
     "rwre_gpu_lazy": ModelSpec(
+        role="article",
         simulate=model_rwre_gpu_lazy.simulate,
         # rwre's walk on Z itself, the environment simulated only where the
         # walker has looked (plans/rwre_gpu_lazy.md §2): exact, no window, so
@@ -227,6 +237,7 @@ MODELS: dict[str, ModelSpec] = {
         batched_cost=True,              # as percolation2d_gpu
     ),
     "erw_urn_gpu": ModelSpec(
+        role="article",
         simulate=model_erw_urn_gpu.simulate,
         # erw's own cost_hint (i), imported, so it cannot drift. The same walk
         # drawn as the urn it is: one thread per sample keeps (m, #up steps)
@@ -314,6 +325,7 @@ MODELS: dict[str, ModelSpec] = {
         batched_cost=True,              # as percolation2d_gpu
     ),
     "percolation_c1_gpu": ModelSpec(
+        role="article",
         simulate=model_percolation_c1_gpu.simulate,
         # Largest cluster C1 on percolation_zd_gpu's lattice (Zhang et al.
         # 2020's observable, site not bond), torus by default. Same draw, label
@@ -375,6 +387,7 @@ MODELS: dict[str, ModelSpec] = {
         batched_cost=True,              # as percolation2d_gpu
     ),
     "percolation_susceptibility_explore": ModelSpec(
+        role="article",
         # The same S(p) as percolation_susceptibility, measured on Z^dim itself
         # by growing the clusters of seeds on an axis segment -- memory ~
         # cluster, not box (user, 2026-11-03). No cost_hint: the work is
@@ -390,6 +403,7 @@ MODELS: dict[str, ModelSpec] = {
         device_fill=model_percolation_susceptibility_explore.device_fill,
     ),
     "percolation_susceptibility_layers": ModelSpec(
+        role="article",
         # The explore model's S(p) from the origin, grown breadth first by
         # chemical layer, keeping only the last three layers once the table
         # holds max_live sites: memory ~ three layers, not |C| (user,
@@ -410,6 +424,7 @@ MODELS: dict[str, ModelSpec] = {
         latency_bound=True,
     ),
     "percolation_susceptibility_hybrid": ModelSpec(
+        role="article",
         # The layers models' S(p): every sample starts on a CPU thread; one
         # that would pass `cut` sites is regrown from its seed on the GPU
         # (user, 2026-11-12). Same samples bit for bit. Experiment 60.
@@ -419,6 +434,7 @@ MODELS: dict[str, ModelSpec] = {
         device_fill=model_percolation_susceptibility_hybrid.device_fill,
     ),
     "percolation_tau_leath": ModelSpec(
+        role="article",
         # Q(s) = P(|C(0)| >= s) ~ s**(2-tau) by Leath growth from the origin,
         # Mertens & Moore Sec. V (user, 2026-11-08). gamma = 2 - tau. No
         # cost_hint: the work ~ s**(3-tau) holds the estimand (ground rule 4).
@@ -439,6 +455,7 @@ MODELS: dict[str, ModelSpec] = {
         shared_sampler=model_percolation_tau_zd.shared_sampler,
     ),
     "template": ModelSpec(
+        role="template",
         simulate=model_template.simulate,
         cost_hint=model_template.cost_hint,
         # The model to copy when adding one (TUTORIAL.md): a toy with a known
