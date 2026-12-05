@@ -965,9 +965,11 @@ reports, one adapting the pipeline to their own model. Decided with the user
       of experiments 00 and 61
 
 ### P1 — organize for the two readers
-- [ ] Rewrite the top of `README.md` around two entry points, "Reproduce the paper"
+- [x] ~~Rewrite the top of `README.md` around two entry points, "Reproduce the paper"
       (→ `ARTICLE.md`) and "Use it on your own model" (→ tutorial). Drop the stale
-      Status section ("all three experiments pass", models `srw`/`synthetic` only)
+      Status section ("all three experiments pass", models `srw`/`synthetic` only)~~
+      (2026-12-05). "Use it on your own model" points to `models/README.md` and
+      `src/study/README.md` until the tutorial exists
 - [ ] Split `experiments/` into paper experiments and a curated set of exploratory
       examples, with an index (`experiments/README.md`) giving one line per experiment:
       question, model, status. First decide which exploratory experiments go in
