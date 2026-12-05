@@ -8,6 +8,9 @@ Per-model simulation logic, one file per registered model (user's own framing,
 
 ## Adding a model
 
+`TUTORIAL.md` walks through this with `template.py`, a model to copy, from the recipe
+to reading the result. This section is the reference.
+
 Two files change, and no driver does.
 
 **1. Write `models/<name>.py`.** One required function:

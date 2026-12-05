@@ -48,6 +48,7 @@ from models import rwre_gpu as model_rwre_gpu
 from models import rwre_gpu_lazy as model_rwre_gpu_lazy
 from models import srw as model_srw
 from models import synthetic as model_synthetic
+from models import template as model_template
 
 
 @dataclass(frozen=True)
@@ -436,6 +437,12 @@ MODELS: dict[str, ModelSpec] = {
         # this repo with a rational target. Kept out of the code path all the
         # same.
         shared_sampler=model_percolation_tau_zd.shared_sampler,
+    ),
+    "template": ModelSpec(
+        simulate=model_template.simulate,
+        cost_hint=model_template.cost_hint,
+        # The model to copy when adding one (TUTORIAL.md): a toy with a known
+        # answer, gamma = 1/2, omega_1 = 1, so a first run can be checked by hand.
     ),
 }
 
