@@ -1,0 +1,8 @@
+# The GPU models (models/*_gpu.py): everything in requirements.txt, plus cupy.
+#   pip install -r requirements-gpu.txt
+# Needs an NVIDIA GPU with CUDA 12. cupy is imported lazily, only by the *_gpu
+# models, so the rest of the repo runs without it. A cuRAND stream is only
+# reproducible on the same cupy/CUDA version, so this pin is part of what a
+# *_gpu seed means.
+-r requirements.txt
+cupy-cuda12x==14.2.0

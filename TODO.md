@@ -980,9 +980,12 @@ reports, one adapting the pipeline to their own model. Decided with the user
       (2026-12-05): `TUTORIAL.md`, `models/template.py` (registered), recipe
       `experiments/template/recipes/samples_pilot.json`; checked with a 5 min autopilot run
       on purus, gamma = 0.50006 +- 0.00011
-- [ ] Mark each `tools/models.py` registry entry as used in the article or exploratory
-- [ ] Move `cupy-cuda12x` to `requirements-gpu.txt`. State the Python versions actually
-      tested (3.10 here, 3.12 on the GPU hosts) instead of the 3.9.2 pin
+- [x] ~~Mark each `tools/models.py` registry entry as used in the article or exploratory~~
+      (2026-12-05): `ModelSpec.role`, 7 article models (from the 34 studies' recipes),
+      `template`, 18 exploratory
+- [x] ~~Move `cupy-cuda12x` to `requirements-gpu.txt`. State the Python versions actually
+      tested (3.10 here, 3.12 on the GPU hosts) instead of the 3.9.2 pin~~ (2026-12-05;
+      3.12.3 from `.venv-py312/pyvenv.cfg`, which has every pin but `numba`)
 
 ### P2 — cleanup
 - [ ] Remove stub/empty experiments (04, 28, 31–37, 40) and leftover recipes
