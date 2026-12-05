@@ -973,10 +973,13 @@ reports, one adapting the pipeline to their own model. Decided with the user
 - [ ] Split `experiments/` into paper experiments and a curated set of exploratory
       examples, with an index (`experiments/README.md`) giving one line per experiment:
       question, model, status. First decide which exploratory experiments go in
-- [ ] Tutorial "use it on your own model": a template `models/template.py` and a template
+- [x] ~~Tutorial "use it on your own model": a template `models/template.py` and a template
       recipe, which recipe fields matter (scales, ρ, n, R), `cost_hint`, running
       `autopilot.py`, reading the verdicts, what to do when a check fails. Promote the
-      "Adding a model" section of `models/README.md`
+      "Adding a model" section of `models/README.md`~~
+      (2026-12-05): `TUTORIAL.md`, `models/template.py` (registered), recipe
+      `experiments/template/recipes/samples_pilot.json`; checked with a 5 min autopilot run
+      on purus, gamma = 0.50006 +- 0.00011
 - [ ] Mark each `tools/models.py` registry entry as used in the article or exploratory
 - [ ] Move `cupy-cuda12x` to `requirements-gpu.txt`. State the Python versions actually
       tested (3.10 here, 3.12 on the GPU hosts) instead of the 3.9.2 pin

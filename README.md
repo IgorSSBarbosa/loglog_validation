@@ -25,6 +25,8 @@ runs the whole pipeline within a time budget:
 python3 src/study/autopilot.py -meta <your recipe>.json --study mystudy --time 2h
 ```
 
+- [`TUTORIAL.md`](TUTORIAL.md): start here. Adding a model step by step, from the
+  template `models/template.py` to reading the result and what to do when a check fails.
 - [`models/README.md`](models/README.md), "Adding a model": the contract `simulate`
   must meet, and the recipe format.
 - [`src/study/README.md`](src/study/README.md): what each step does, the verdicts it
