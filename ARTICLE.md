@@ -80,7 +80,7 @@ Studies marked "batched" in the article (the susceptibility on $\mathbb Z^2$ and
 $\mathbb Z^5$) average blocks of samples before taking the log, so $n$ counts batches.
 Their recipes carry `batch_factor` and `batch_exponent`.
 
-Samplers named `*_gpu` need an NVIDIA GPU and `cupy`. The others run on the CPU.
+Samplers named `*_gpu` need an NVIDIA GPU and `cupy` (`pip install -r requirements-gpu.txt`). The others run on the CPU.
 
 ## Repeating a run
 

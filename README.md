@@ -40,9 +40,13 @@ python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-Run everything from the repository root. The versions in `requirements.txt` are pinned.
-The code has been run on Python 3.10 and 3.12, and is written to run on 3.9. Samplers
-named `*_gpu` need an NVIDIA GPU (CUDA 12) and `cupy`; all others run on the CPU.
+For the GPU models (`models/*_gpu.py`), which need an NVIDIA GPU with CUDA 12, install
+`requirements-gpu.txt` instead: the same packages plus `cupy`. All other models run on
+the CPU.
+
+Run everything from the repository root. The versions are pinned. The code has been
+run with these pins on Python 3.10.12 and on 3.12.3 (there without `numba`), and is
+written to run on 3.9.
 
 ## Quickstart
 
