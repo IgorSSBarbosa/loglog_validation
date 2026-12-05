@@ -198,3 +198,7 @@ recreate it with the commands above rather than committing it. Run the test suit
 This is a from-scratch restart of `../loglog_experiments/` (kept as historical
 reference, not reused) — see `PLAN.md` for why, plus the ground rules and the full
 experiment ladder.
+
+## License
+
+MIT (`LICENSE`), for the code, the results and the text. To cite this repository, see `CITATION.cff`.

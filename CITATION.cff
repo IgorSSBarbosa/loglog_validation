@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "loglog_validation: simulations for the article \"The Log-Log Plot Technique\""
+type: software
+authors:
+  - family-names: "Soares Barbosa"
+    given-names: "Igor"
+license: MIT
+repository-code: "https://github.com/IgorSSBarbosa/loglog_validation"
+keywords:
+  - log-log plot
+  - scaling exponents
+  - Monte Carlo
+  - percolation
+  - random walks

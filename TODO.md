@@ -955,7 +955,8 @@ reports, one adapting the pipeline to their own model. Decided with the user
       Step 4" (2026-12-04). (Ak) is the k-th assumption of Subsection "Definitions and
       assumptions". The article itself never says so: suggest tagging the six assumptions
       (A1)–(A6) in `main.tex`~~
-- [ ] Add a `LICENSE` and a `CITATION.cff`
+- [x] ~~Add a `LICENSE` (MIT, everything) and a `CITATION.cff` (user, 2026-12-05).
+      Add the DOI and `version` to `CITATION.cff` at the Zenodo step~~
 - [x] ~~`derivations/` is local only (user, 2026-12-04; untracked in `6af65d4`, still in
       history). References replaced by the article's definitions or dropped (2026-12-04),
       except `plans/`, which moves out with the internal notes (P2):
