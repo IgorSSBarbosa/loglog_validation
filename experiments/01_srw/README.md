@@ -968,3 +968,13 @@ its share of the kept weight; its $\chi^2$ gives the warning (⚠). ✓/✗: the
 | `omega_windows_30m` | 0.500099 | 1.01 | 0.000429 ✓ | 0.996 ± 0.0919 | 8..16384 (0.32) | -0.247 | 0.000205 | 0.000446 ✓ |
 
 Coverage of every reference: old 1/1, new 1/1.
+
+## Truncated-expansion family (deterministic, no simulation)
+
+`plot_expansion_family.py` draws $f_J(n)=a_0\sqrt n\,\exp\big(\sum_{j\le J}a_j n^{-(2j-1)}\big)$,
+$J=0..5$, with $a_j=(1-4^j)B_{2j}/(2j(2j-1))$ from the article's Theorem `thm:srw_expansion`,
+against the exact $\mathbb{E}|S_{2L}|=2^{1-2L}L\binom{2L}{L}$ (80-digit `Decimal`). Before
+plotting it checks (C1) $a_1..a_4=-\tfrac14,\tfrac1{24},-\tfrac1{20},\tfrac{17}{112}$ exactly and
+(C2) $-(f_J/\mathbb{E}|S_n|-1)\,n^{2J+1}\to a_{J+1}$ to $10^{-3}$ at $n=2^{12}$ for every $J$;
+both pass. Output: `images/expansion_family.png`. It is a standalone figure and feeds nothing
+into the estimators, so the "acceptance criteria, not inputs" rule above still holds.
