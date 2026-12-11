@@ -20,7 +20,10 @@ Numeric checks, run before anything is drawn (script exits non-zero on failure):
       ratio agrees with a_{J+1} to relative tolerance 1e-3.
 
 Usage:  python3 experiments/01_srw/plot_expansion_family.py [--jmax 5] [--nmax-exp 12]
-Output: experiments/01_srw/images/expansion_family.png (overwritten on rerun).
+Output (overwritten on rerun), in experiments/01_srw/images/:
+  expansion_family_factor.png  f_J(n)/(a_0 sqrt n) vs n, with exact points
+  expansion_family_error.png   |f_J/E|S_n| - 1| vs n, with predicted |a_{J+1}| n^{-omega_{J+1}}
+  expansion_family_slope.png   log2(f(2n)/f(n)) vs n (the rho=2 log-log slope)
 """
 import argparse
 import sys
@@ -121,50 +124,62 @@ def main():
             return r"$f_0=a_0\sqrt{n}$"
         return rf"$f_{J}$: $+\,a_{J}n^{{-{2*J-1}}}$" if J > 1 else r"$f_1=a_0\sqrt{n}\,e^{a_1 n^{-1}}$"
 
-    fig, ax = plt.subplots(1, 3, figsize=(17, 5.2))
+    outs = []
+
+    def new_axes():
+        fig, ax = plt.subplots(figsize=(7, 5.2))
+        return fig, ax
+
+    def save(fig, name):
+        fig.tight_layout()
+        out = HERE / "images" / name
+        fig.savefig(out, dpi=150)
+        plt.close(fig)
+        outs.append(out)
+
+    fig, ax0 = new_axes()
 
     # (a) the finite-size factor f_J(n) / (a_0 sqrt n)
     for J in range(J_MAX + 1):
-        ax[0].plot(n_cont, f(n_cont, J) / (a0 * np.sqrt(n_cont)), color=colors[J], label=label(J))
-    ax[0].plot(n_even[:40], exact[:40] / (a0 * np.sqrt(n_even[:40])), "o", ms=4, color="crimson",
+        ax0.plot(n_cont, f(n_cont, J) / (a0 * np.sqrt(n_cont)), color=colors[J], label=label(J))
+    ax0.plot(n_even[:40], exact[:40] / (a0 * np.sqrt(n_even[:40])), "o", ms=4, color="crimson",
                mfc="none", label=r"exact $\mathbb{E}|S_n|$ (even $n$)")
-    ax[0].set(xscale="log", xlim=(1, 100), ylim=(0.6, 1.05), xlabel="$n$",
+    ax0.set(xscale="log", xlim=(1, 100), ylim=(0.6, 1.05), xlabel="$n$",
               ylabel=r"$f_J(n)\,/\,(a_0\sqrt{n})$",
-              title="(a) finite-size factor of each truncation")
-    ax[0].axhline(1, color="gray", lw=0.6)
-    ax[0].legend(fontsize=8, loc="lower right")
+              title="finite-size factor of each truncation $f_J$")
+    ax0.axhline(1, color="gray", lw=0.6)
+    ax0.legend(fontsize=8, loc="lower right")
+    save(fig, "expansion_family_factor.png")
 
+    fig, ax1 = new_axes()
     # (b) relative error vs exact, with the predicted |a_{J+1}| n^{-omega_{J+1}}
     for J in range(J_MAX + 1):
         e = np.abs(rel_err[J])
-        ax[1].plot(n_even, np.where(e > 0, e, np.nan), color=colors[J], label=f"$J={J}$")
-        ax[1].plot(n_even, abs(af[J + 1]) * n_even ** (-(2 * J + 1.0)), ":", color=colors[J], lw=1)
-    ax[1].set(xscale="log", yscale="log", xlabel="$n$ (even)", ylim=(1e-40, 1),
+        ax1.plot(n_even, np.where(e > 0, e, np.nan), color=colors[J], label=f"$J={J}$")
+        ax1.plot(n_even, abs(af[J + 1]) * n_even ** (-(2 * J + 1.0)), ":", color=colors[J], lw=1)
+    ax1.set(xscale="log", yscale="log", xlabel="$n$ (even)", ylim=(1e-40, 1),
               ylabel=r"$|f_J(n)/\mathbb{E}|S_n| - 1|$",
-              title=r"(b) error of $f_J$; dotted: $|a_{J+1}|\,n^{-\omega_{J+1}}$")
-    ax[1].legend(fontsize=8, loc="lower left", ncol=2)
+              title=r"error of $f_J$; dotted: $|a_{J+1}|\,n^{-\omega_{J+1}}$")
+    ax1.legend(fontsize=8, loc="lower left", ncol=2)
+    save(fig, "expansion_family_error.png")
 
+    fig, ax2 = new_axes()
     # (c) two-point slope with rho = 2: what the log-log plot sees, -> gamma = 1/2
     n2 = 2 ** np.arange(1, args.nmax_exp)
     for J in range(J_MAX + 1):
-        ax[2].plot(n2, np.log2(f(2.0 * n2, J) / f(1.0 * n2, J)), "-", marker=".", color=colors[J],
+        ax2.plot(n2, np.log2(f(2.0 * n2, J) / f(1.0 * n2, J)), "-", marker=".", color=colors[J],
                    label=f"$J={J}$")
     ex = {int(n): v for n, v in zip(n_even, exact)}
-    ax[2].plot(n2, [np.log2(ex[2 * int(n)] / ex[int(n)]) for n in n2], "o", ms=6, mfc="none",
+    ax2.plot(n2, [np.log2(ex[2 * int(n)] / ex[int(n)]) for n in n2], "o", ms=6, mfc="none",
                color="crimson", label="exact")
-    ax[2].axhline(0.5, color="gray", lw=0.6)
-    ax[2].set(xscale="log", xlabel="$n$", ylim=(0.49, 0.62),
+    ax2.axhline(0.5, color="gray", lw=0.6)
+    ax2.set(xscale="log", xlabel="$n$", ylim=(0.49, 0.62),
               ylabel=r"$\log_2(f(2n)/f(n))$",
-              title=r"(c) local slope between $n$ and $2n$ ($\to\gamma=1/2$)")
-    ax[2].legend(fontsize=8)
-
-    fig.suptitle(r"SRW: $f_J(n)=a_0\sqrt{n}\,\exp(\sum_{j\leq J}a_j n^{-(2j-1)})$,"
-                 r"  $a_0=\sqrt{2/\pi}$,  $a_j=(1-4^j)B_{2j}/(2j(2j-1))$")
-    fig.tight_layout()
-    out = HERE / "images" / "expansion_family.png"
-    fig.savefig(out, dpi=150)
-    print("wrote", out)
-
+              title=r"local slope between $n$ and $2n$ ($\to\gamma=1/2$)")
+    ax2.legend(fontsize=8)
+    save(fig, "expansion_family_slope.png")
+    for out in outs:
+        print("wrote", out)
 
 if __name__ == "__main__":
     main()

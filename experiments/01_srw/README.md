@@ -976,5 +976,5 @@ $J=0..5$, with $a_j=(1-4^j)B_{2j}/(2j(2j-1))$ from the article's Theorem `thm:sr
 against the exact $\mathbb{E}|S_{2L}|=2^{1-2L}L\binom{2L}{L}$ (80-digit `Decimal`). Before
 plotting it checks (C1) $a_1..a_4=-\tfrac14,\tfrac1{24},-\tfrac1{20},\tfrac{17}{112}$ exactly and
 (C2) $-(f_J/\mathbb{E}|S_n|-1)\,n^{2J+1}\to a_{J+1}$ to $10^{-3}$ at $n=2^{12}$ for every $J$;
-both pass. Output: `images/expansion_family.png`. It is a standalone figure and feeds nothing
+both pass. Output: three figures in `images/`: `expansion_family_factor.png` ($f_J/(a_0\sqrt n)$), `expansion_family_error.png` (relative error vs exact), `expansion_family_slope.png` ($\log_2(f(2n)/f(n))$). It is a standalone figure and feeds nothing
 into the estimators, so the "acceptance criteria, not inputs" rule above still holds.
